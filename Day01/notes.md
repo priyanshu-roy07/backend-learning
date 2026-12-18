@@ -1,8 +1,8 @@
 Exercise 1
 Q. What is a client?
-A client is something that asks for a request over web.
+A client is a software application/device that initiates a request to a server.
 Q. What is a server?
-A server is part of backend which processes the request of the client.
+A server is a system/software that receives requests and provides responses/services.
 Q. What happens when a client sends a request?
 When a client sends a request, it reaches the server through the web following HTTP protocols. Then the server processes the request and sends it back to the client.
 Q. What is HTTP?
