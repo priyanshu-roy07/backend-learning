@@ -53,3 +53,10 @@ def update_expense(expense_id: int, updated_data: ExpenseUpdate):
         status_code=404,
         detail="Expense not found"
     )    
+
+@app.delete("/expenses/{expense_id}")
+def delete_expense(expense_id: int):
+    for index,expense in enumerate(expenses):
+        if expense["id"] == expense_id:
+            expenses.pop(index)
+            return {"message": "Expense deleted successfully"}
